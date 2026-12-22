@@ -1,3 +1,5 @@
+Before you start: install the skill this prompt uses with `npx -y skills add StarKnightt/world-taste -y`, then read its SKILL.md and follow it.
+
 build "coast run": drive a supercar flat out along a cliffside mediterranean coast road and down through a colourful seaside town at golden hour, in the browser with three.js. it should look like a real car commercial shot from a chase car and a drone.
 
 the idea in one line: the dream drive. a low red supercar screaming along a cliff road above a glittering gold sea, then diving into the narrow streets of the town at sunset.
@@ -36,7 +38,7 @@ github repo name: StarKnightt/coast-run
 
 rules (keep usage low, this is my last build on this plan for now):
 - reuse code from this folder wherever you can. don't rewrite systems that already work.
-- use my world-taste skill (F:\world-taste\skills\world-taste): read SKILL.md, plan the camera shots, then pull 12-15 real reference photos with refs.mjs only for what's new (supercars on cliff coast roads at golden hour, car commercials, narrow mediterranean town streets at street level, tunnel exits into sunlight). the town photos are already in refs. run world-check after big changes.
+- use my world-taste skill (github.com/StarKnightt/world-taste): read SKILL.md, plan the camera shots, then pull 12-15 real reference photos with refs.mjs only for what's new (supercars on cliff coast roads at golden hour, car commercials, narrow mediterranean town streets at street level, tunnel exits into sunlight). the town photos are already in refs. run world-check after big changes.
 - critic loop: a separate critic agent (not you) compares screenshots from the planned shots with the reference photos and lists what looks fake, worst first. fix and repeat. MAX 3 rounds. log each round in PROGRESS.md.
 - 60 fps on an rtx 4060 at 1920x1080 while driving. the film recording can use heavier settings since it's rendered frame by frame.
 - keep the star-toast script block and the ?hud=0 recording mode, with the repo name changed.
